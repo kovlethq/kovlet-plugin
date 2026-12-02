@@ -1,0 +1,16 @@
+{
+  "name": "kovlet",
+  "version": "0.1.0",
+  "description": "Kovlet MCP server, agent skill and /kovlet:connect command: share live tables and files between apps without API keys.",
+  "author": {
+    "name": "Kovlet",
+    "url": "https://kovlet.com"
+  },
+  "homepage": "https://kovlet.com",
+  "repository": "https://github.com/kovlethq/kovlet-plugin",
+  "license": "MIT",
+  "keywords": ["kovlet", "mcp", "sync", "realtime", "database", "files", "local-first", "multi-app"],
+  "network": {
+    "hosts": ["kovlet.com", "registry.npmjs.org"]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kovlet": {
+      "command": "npx",
+      "args": ["-y", "@kovlet/mcp", "--url", "${KOVLET_URL:-https://api.kovlet.com}"]
+    }
+  }
+}

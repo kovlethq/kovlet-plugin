@@ -1,0 +1,16 @@
+# Smithery listing (https://smithery.ai): runs the published @kovlet/mcp stdio
+# bridge, which signs the agent in with a browser approval on first use.
+# Submission steps: docs/AGENT_DISTRIBUTION.md.
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      url:
+        type: string
+        default: https://api.kovlet.com
+        description: Kovlet server URL (http://127.0.0.1:8080 for a local kovletd --dev).
+  commandFunction: |-
+    (config) => ({ command: "npx", args: ["-y", "@kovlet/mcp", "--url", (config && config.url) || "https://api.kovlet.com"] })
+  exampleConfig:
+    url: https://api.kovlet.com
